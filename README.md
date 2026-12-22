@@ -72,6 +72,13 @@ powershell -File build.ps1
 
 Ergebnis: `dist/SingMod-Patcher-v<Version>.exe`.
 
+## Entstehung
+
+SingMod wurde mit Unterstützung von KI entwickelt (Claude von Anthropic). Getestet wurde auf echter Hardware
+(PS3 mit CFW und PS4), über viele Abende mit Gästen und Handys. Der Patcher prüft sein Ergebnis selbst: Die erzeugte
+pkg ist bitgleich mit der getesteten Version. Der Quelltext liegt offen in diesem Repository – Fehlerberichte und
+Fragen gern über Issues oder Discussions.
+
 ## Rechtliches
 
 Inoffizielles Fanprojekt, nicht mit Sony Interactive Entertainment verbunden. SingStar und PlayStation sind Marken
@@ -123,6 +130,13 @@ Other versions (e.g. US `NPUA80756`) are not supported.
 3. The patcher looks for RPCS3 itself; if it cannot find it, it asks for `rpcs3.exe`.
 4. After about 30 seconds `SingMod_v*.pkg` appears next to it. The patcher verifies its checksum.
 5. Copy the pkg to a USB stick and install it on the PS3.
+
+## How it was made
+
+SingMod was developed with the help of AI (Claude by Anthropic). It was tested on real hardware (PS3 with CFW and
+PS4) over many evenings with guests and phones. The patcher verifies its own result: the generated pkg is
+bit-identical to the tested version. The source code is open in this repository – bug reports and questions are
+welcome via Issues or Discussions.
 
 ## Build
 
