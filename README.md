@@ -100,10 +100,11 @@ data comes from your own files, only the SingMod changes are included.
   scan the QR code, no app needed: search and request songs, see the queue, cheer, send a photo for the party profile.
   **The phone does not work as a microphone replacement** – you still need microphones to sing.
 - **Queue in the game:** requests show up instantly and can be reordered, deleted and started directly.
-- **Tidier main menu:** "Mitmachen" (join in: QR code and address from the console's IP) and "Warteschlange" (queue)
-  instead of Store and Community.
+- **Tidier main menu:** "Join in" (QR code and address from the console's IP) and "Queue" instead of Store and
+  Community.
 
-Screenshots: see above (main menu, "Mitmachen" page with QR code, queue, request page on the phone).
+Screenshots: see above (main menu, "Join in" page with QR code, queue, request page on the phone). They show the
+German menus; on an English console they read "Join in", "Queue" and "BY PHONE".
 
 ## Requirements
 
