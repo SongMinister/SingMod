@@ -74,8 +74,8 @@ Ergebnis: `dist/SingMod-Patcher-v<Version>.exe`.
 
 ## Entstehung
 
-SingMod wurde mit Unterstützung von KI entwickelt (Claude von Anthropic). Getestet wurde auf echter Hardware
-(PS3 mit CFW und PS4), über viele Abende mit Gästen und Handys. Der Patcher prüft sein Ergebnis selbst: Die erzeugte
+SingMod wurde mit Unterstützung von KI entwickelt (Claude von Anthropic). Über viele Abende getestet, auf echter Hardware
+(PS3 mit CFW und PS4). Der Patcher prüft sein Ergebnis selbst: Die erzeugte
 pkg ist bitgleich mit der getesteten Version. Der Quelltext liegt offen in diesem Repository – Fehlerberichte und
 Fragen gern über Issues oder Discussions.
 
@@ -133,8 +133,8 @@ Other versions (e.g. US `NPUA80756`) are not supported.
 
 ## How it was made
 
-SingMod was developed with the help of AI (Claude by Anthropic). It was tested on real hardware (PS3 with CFW and
-PS4) over many evenings with guests and phones. The patcher verifies its own result: the generated pkg is
+SingMod was developed with the help of AI (Claude by Anthropic). Tested over many evenings on real hardware (PS3 with CFW
+and PS4). The patcher verifies its own result: the generated pkg is
 bit-identical to the tested version. The source code is open in this repository – bug reports and questions are
 welcome via Issues or Discussions.
 
