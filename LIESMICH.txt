@@ -5,6 +5,13 @@ Macht aus deiner SingStar-pkg die aktuelle SingMod-pkg ("SingStar SingMod" als e
 Warteschlange, Songwuensche und Fotos vom Handy). Inoffizielles Fanprojekt. Der Patcher enthaelt keine
 Dateien von Sony und keine Schluessel; er aendert nur Dateien, die du selbst besitzt.
 
+Was SingMod aendert:
+  - Alle Verbindungen zu den abgeschalteten SingStar-Servern sind ausgebaut (keine PSN-Anmeldung beim Start).
+  - Die Enabler-Disc/ISO muss zum Spielen nicht mehr eingelegt oder eingebunden werden
+    (der Patcher baut das Enabler-Paket einmalig ein).
+  - Die Funktionen der nicht mehr erhaeltlichen SingStar-Mic-App laufen im Handy-Browser (QR-Code, keine App).
+    Als Mikrofon-Ersatz funktioniert das Handy NICHT.
+
 Du brauchst:
   1. SingStar fuer PS3 (EU) als gepatchte pkg:
      Content-ID EP9000-NPEA00374_00-SINGSTARPS3V0100, Version 04.00
@@ -34,6 +41,13 @@ SingMod Patcher (PS3)
 Turns your SingStar pkg into the current SingMod pkg ("SingStar SingMod" as its own game in the XMB,
 queue, song requests and photos from phones). Unofficial fan project. The patcher contains no Sony files
 and no keys; it only modifies files you own yourself.
+
+What SingMod changes:
+  - All connections to the shut-down SingStar servers are removed (no PSN sign-in at startup).
+  - The Enabler disc/ISO no longer has to be inserted or mounted to play
+    (the patcher builds the Enabler package in once).
+  - The features of the discontinued SingStar Mic app run in the phone's browser (QR code, no app).
+    The phone does NOT work as a microphone replacement.
 
 You need:
   1. SingStar for PS3 (EU) as a patched pkg:

@@ -8,6 +8,19 @@ eigenes Spiel „SingStar SingMod“ im XMB, die Original-SingStar bleibt unver�
 Der Patcher macht aus deiner SingStar-pkg die SingMod-pkg. Er enthält **keine Dateien von Sony und keine
 Schlüssel**: Alle Originaldaten kommen aus deinen eigenen Dateien, mitgeliefert werden nur die SingMod-Änderungen.
 
+## Was SingMod ändert
+
+- **Ohne SingStar-Server:** Alle Verbindungen zu den abgeschalteten SingStar-Servern sind ausgebaut – keine
+  PSN-Anmeldung, keine Wartezeit und keine Fehlermeldung beim Start.
+- **Ohne Enabler-Disc:** Der SingStar Digital Enabler muss zum Spielen nicht mehr als Disc oder ISO eingelegt bzw.
+  eingebunden werden. Der Patcher baut das Enabler-Paket einmalig ein (nur dafür braucht er die ISO).
+- **Handy statt Mic-App:** Die Funktionen der nicht mehr erhältlichen SingStar-Mic-App laufen jetzt im Browser jedes
+  Handys – QR-Code scannen, keine App nötig: Songs suchen und wünschen, Warteschlange ansehen, jubeln, Foto fürs
+  Party-Profil schicken. **Als Mikrofon-Ersatz funktioniert das Handy nicht** – zum Singen braucht man weiter Mikrofone.
+- **Warteschlange im Spiel:** Wünsche erscheinen sofort, lassen sich umsortieren, löschen und direkt starten.
+- **Aufgeräumtes Hauptmenü:** „Mitmachen“ (QR-Code und Adresse aus der IP der Konsole) und „Warteschlange“ statt
+  Store und Community.
+
 ## Bilder
 
 | Hauptmenü | Mitmachen |
@@ -76,6 +89,19 @@ SingMod adds a queue, song requests and guest photos from phones to **SingStar f
 
 The patcher turns your SingStar pkg into the SingMod pkg. It contains **no Sony files and no keys**: all original
 data comes from your own files, only the SingMod changes are included.
+
+## What SingMod changes
+
+- **No SingStar servers needed:** all connections to the shut-down SingStar servers are removed – no PSN sign-in,
+  no waiting and no error message at startup.
+- **No Enabler disc:** the SingStar Digital Enabler no longer has to be inserted or mounted as a disc or ISO to play.
+  The patcher builds the Enabler package in once (that is the only thing it needs the ISO for).
+- **Phone instead of the Mic app:** the features of the discontinued SingStar Mic app now run in any phone's browser –
+  scan the QR code, no app needed: search and request songs, see the queue, cheer, send a photo for the party profile.
+  **The phone does not work as a microphone replacement** – you still need microphones to sing.
+- **Queue in the game:** requests show up instantly and can be reordered, deleted and started directly.
+- **Tidier main menu:** "Mitmachen" (join in: QR code and address from the console's IP) and "Warteschlange" (queue)
+  instead of Store and Community.
 
 Screenshots: see above (main menu, "Mitmachen" page with QR code, queue, request page on the phone).
 
