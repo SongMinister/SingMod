@@ -8,6 +8,20 @@ eigenes Spiel „SingStar SingMod“ im XMB, die Original-SingStar bleibt unver�
 Der Patcher macht aus deiner SingStar-pkg die SingMod-pkg. Er enthält **keine Dateien von Sony und keine
 Schlüssel**: Alle Originaldaten kommen aus deinen eigenen Dateien, mitgeliefert werden nur die SingMod-Änderungen.
 
+## Bilder
+
+| Hauptmenü | Mitmachen |
+|---|---|
+| ![Hauptmenü mit Mitmachen und Warteschlange](screenshots/hauptmenue.png) | ![Mitmachen-Seite mit QR-Code](screenshots/mitmachen.png) |
+| **Warteschlange** | **Auf dem Handy** |
+| ![Warteschlange mit Songwünschen](screenshots/warteschlange.png) | <img src="screenshots/handy.jpg" alt="Wunschseite auf dem Handy" width="260"> |
+
+- **Mitmachen:** Gäste scannen den QR-Code und landen auf der Wunschseite – ohne App, direkt vom Spiel ausgeliefert.
+- **Warteschlange:** Wünsche erscheinen sofort, lassen sich umsortieren, löschen und direkt starten.
+- **Auf dem Handy:** Songs suchen und wünschen, jubeln (Klatschen bis Riesenjubel) und ein Foto fürs Party-Profil schicken.
+
+*Bilder: Menüs der PS4-Fassung, auf der PS3 gleich. QR-Code und Adresse unkenntlich gemacht.*
+
 ## Voraussetzungen
 
 1. SingStar für PS3 (EU) als gepatchte pkg: Content-ID `EP9000-NPEA00374_00-SINGSTARPS3V0100`, Version 04.00
@@ -62,6 +76,8 @@ SingMod adds a queue, song requests and guest photos from phones to **SingStar f
 
 The patcher turns your SingStar pkg into the SingMod pkg. It contains **no Sony files and no keys**: all original
 data comes from your own files, only the SingMod changes are included.
+
+Screenshots: see above (main menu, "Mitmachen" page with QR code, queue, request page on the phone).
 
 ## Requirements
 
