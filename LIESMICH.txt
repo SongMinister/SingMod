@@ -5,6 +5,14 @@ Macht aus deiner SingStar-pkg die aktuelle SingMod-pkg ("SingStar SingMod" als e
 Warteschlange, Songwuensche und Fotos vom Handy). Inoffizielles Fanprojekt. Der Patcher enthaelt keine
 Dateien von Sony und keine Schluessel; er aendert nur Dateien, die du selbst besitzt.
 
+Credits: SingMod ist eine Modifikation der gepatchten SingStar Digital App fuer PS3 und des SingStar Digital
+Enablers, beide von Shy_Guy_1980:
+  https://www.reddit.com/r/SingStar/s/KhdTVqEYaW
+Grundlage dafuer ist auch die jahrelange Arbeit von EdnessP an der Verschluesselung und den Song-Archiven:
+  https://github.com/EdnessP/scee-london
+sowie die Arbeit anderer aus der Community davor. Ohne sie gaebe es SingMod nicht. SingMod veraendert diese
+Releases und ergaenzt sie um neue Funktionen.
+
 Was SingMod aendert:
   - Alle Verbindungen zu den abgeschalteten SingStar-Servern sind ausgebaut (keine PSN-Anmeldung beim Start).
   - Die Enabler-Disc/ISO muss zum Spielen nicht mehr eingelegt oder eingebunden werden
@@ -13,9 +21,9 @@ Was SingMod aendert:
     Als Mikrofon-Ersatz funktioniert das Handy NICHT.
 
 Du brauchst:
-  1. SingStar fuer PS3 (EU) als gepatchte pkg:
+  1. die gepatchte SingStar Digital App fuer PS3 (EU) von Shy_Guy_1980 als pkg:
      Content-ID EP9000-NPEA00374_00-SINGSTARPS3V0100, Version 04.00
-  2. den SingStar Digital Enabler als ISO (SSENABLER)
+  2. den SingStar Digital Enabler von Shy_Guy_1980 als ISO (SSENABLER)
   3. RPCS3 (kostenloser PS3-Emulator, rpcs3.net) – entschluesselt das EBOOT, keine Firmware noetig.
      In einen normalen Ordner entpacken (z. B. C:\RPCS3), nicht direkt aus dem Archiv starten.
   4. eine PS3 mit CFW und Paket-Installer
@@ -42,6 +50,14 @@ Turns your SingStar pkg into the current SingMod pkg ("SingStar SingMod" as its 
 queue, song requests and photos from phones). Unofficial fan project. The patcher contains no Sony files
 and no keys; it only modifies files you own yourself.
 
+Credits: SingMod is a modification of the patched SingStar Digital App for PS3 and the SingStar Digital Enabler,
+both created by Shy_Guy_1980:
+  https://www.reddit.com/r/SingStar/s/KhdTVqEYaW
+They in turn build on EdnessP's years of work on SingStar's encryption and song archives:
+  https://github.com/EdnessP/scee-london
+and on the work of others in the community before them. Without them, SingMod would not exist. SingMod modifies
+these releases and adds new functionality to them.
+
 What SingMod changes:
   - All connections to the shut-down SingStar servers are removed (no PSN sign-in at startup).
   - The Enabler disc/ISO no longer has to be inserted or mounted to play
@@ -50,9 +66,9 @@ What SingMod changes:
     The phone does NOT work as a microphone replacement.
 
 You need:
-  1. SingStar for PS3 (EU) as a patched pkg:
+  1. the patched SingStar Digital App for PS3 (EU) by Shy_Guy_1980 as a pkg:
      content ID EP9000-NPEA00374_00-SINGSTARPS3V0100, version 04.00
-  2. the SingStar Digital Enabler as an ISO (SSENABLER)
+  2. the SingStar Digital Enabler by Shy_Guy_1980 as an ISO (SSENABLER)
   3. RPCS3 (free PS3 emulator, rpcs3.net) – decrypts the EBOOT, no firmware needed.
      Unpack it to a normal folder (e.g. C:\RPCS3), do not run it straight from the archive.
   4. a PS3 with CFW and a package installer

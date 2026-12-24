@@ -2,6 +2,14 @@
 
 *English below.*
 
+> **Credits: SingMod baut auf der Arbeit anderer auf**
+>
+> SingMod ist kein eigenständiges Spiel, sondern eine Modifikation der gepatchten SingStar Digital App für PS3 und des
+> SingStar Digital Enablers. Beide stammen von **Shy_Guy_1980** ([Originalbeitrag](https://www.reddit.com/r/SingStar/s/KhdTVqEYaW)).
+> Grundlage dafür ist auch die jahrelange Arbeit von **EdnessP** an der Verschlüsselung und den Song-Archiven von SingStar
+> ([scee-london](https://github.com/EdnessP/scee-london)) sowie die Arbeit anderer aus der Community davor. Ohne sie gäbe
+> es SingMod nicht. SingMod verändert diese Releases und ergänzt sie um neue Funktionen.
+
 SingMod erweitert **SingStar für PS3** um eine Warteschlange, Songwünsche und Gast-Fotos vom Handy. Es läuft als
 eigenes Spiel „SingStar SingMod“ im XMB, die Original-SingStar bleibt unverändert.
 
@@ -37,8 +45,8 @@ Schlüssel**: Alle Originaldaten kommen aus deinen eigenen Dateien, mitgeliefert
 
 ## Voraussetzungen
 
-1. SingStar für PS3 (EU) als gepatchte pkg: Content-ID `EP9000-NPEA00374_00-SINGSTARPS3V0100`, Version 04.00
-2. der SingStar Digital Enabler als ISO (`SSENABLER`)
+1. die gepatchte SingStar Digital App für PS3 (EU) von Shy_Guy_1980 als pkg: Content-ID `EP9000-NPEA00374_00-SINGSTARPS3V0100`, Version 04.00
+2. der SingStar Digital Enabler von Shy_Guy_1980 als ISO (`SSENABLER`)
 3. [RPCS3](https://rpcs3.net) (kostenloser PS3-Emulator) – entschlüsselt das EBOOT, keine Firmware nötig.
    In einen normalen Ordner entpacken (z. B. `C:\RPCS3`), nicht direkt aus dem Archiv starten.
 4. eine PS3 mit CFW und Paket-Installer
@@ -91,6 +99,14 @@ Lizenz: GPLv3 (siehe `LICENSE`). `src/ps3_self.py` baut `make_self_npdrm` von ge
 
 # SingMod Patcher (PS3)
 
+> **Credits: SingMod is built on other people's work**
+>
+> SingMod is not a standalone game. It is a modification of the patched SingStar Digital App for PS3 and the SingStar
+> Digital Enabler, both created by **Shy_Guy_1980** ([original post](https://www.reddit.com/r/SingStar/s/KhdTVqEYaW)).
+> They in turn build on **EdnessP**'s years of work on SingStar's encryption and song archives
+> ([scee-london](https://github.com/EdnessP/scee-london)), and on the work of others in the community before them.
+> Without them, SingMod would not exist. SingMod modifies these releases and adds new functionality to them.
+
 SingMod adds a queue, song requests and guest photos from phones to **SingStar for PS3**. It runs as its own game
 "SingStar SingMod" in the XMB; the original SingStar stays untouched.
 
@@ -115,8 +131,8 @@ German menus; on an English console they read "Join in", "Queue" and "BY PHONE".
 
 ## Requirements
 
-1. SingStar for PS3 (EU) as a patched pkg: content ID `EP9000-NPEA00374_00-SINGSTARPS3V0100`, version 04.00
-2. the SingStar Digital Enabler as an ISO (`SSENABLER`)
+1. the patched SingStar Digital App for PS3 (EU) by Shy_Guy_1980 as a pkg: content ID `EP9000-NPEA00374_00-SINGSTARPS3V0100`, version 04.00
+2. the SingStar Digital Enabler by Shy_Guy_1980 as an ISO (`SSENABLER`)
 3. [RPCS3](https://rpcs3.net) (free PS3 emulator) – decrypts the EBOOT, no firmware needed.
    Unpack it to a normal folder (e.g. `C:\RPCS3`), do not run it straight from the archive.
 4. a PS3 with CFW and a package installer
